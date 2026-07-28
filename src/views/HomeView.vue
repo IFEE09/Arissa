@@ -240,6 +240,7 @@ onUnmounted(() => {
 
     <!-- Offerings Section -->
     <section id="servicios" class="section-services">
+      <div class="aurora" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header">
           <h2><i class="fa-solid fa-rocket"></i> Lo que hacemos</h2>
@@ -291,6 +292,7 @@ onUnmounted(() => {
 
     <!-- Differentiators Section -->
     <section id="diferenciadores" class="section-differentiators">
+      <div class="aurora" aria-hidden="true"></div>
       <div class="container">
         <div class="section-header">
           <h2><i class="fa-solid fa-gem"></i> Por qué Arissa</h2>
@@ -310,6 +312,7 @@ onUnmounted(() => {
 
     <!-- CTA: Diagnóstico -->
     <section id="diagnostico" class="section-cta">
+      <div class="aurora aurora--gold" aria-hidden="true"></div>
       <div class="container">
         <div class="cta-card">
           <div class="cta-content">
@@ -594,10 +597,15 @@ onUnmounted(() => {
 /* Offerings Section */
 .section-services {
   padding: 4rem 0;
-  background: rgba(26, 26, 46, 0.28);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--glass-border);
+  position: relative;
+  background: rgba(26, 26, 46, 0.18);
+  border-bottom: 1px solid var(--glass-border-soft);
+  overflow: hidden;
+}
+
+.section-services .container {
+  position: relative;
+  z-index: 1;
 }
 
 .offerings-grid {
@@ -607,12 +615,12 @@ onUnmounted(() => {
 }
 
 .offering-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--glass-border);
+  background: var(--glass-tint-md);
+  backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  -webkit-backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  border: 1px solid var(--glass-border-mid);
   border-radius: var(--radius-lg);
-  box-shadow: var(--glass-shadow);
+  box-shadow: var(--glass-shadow-md), var(--glass-inset);
   padding: 2.5rem 2rem;
   transition: all var(--transition-smooth);
   display: flex;
@@ -635,12 +643,13 @@ onUnmounted(() => {
 }
 
 .offering-card:hover {
-  background: rgba(26, 26, 46, 0.58);
-  border-color: rgba(13, 92, 90, 0.45);
+  background: rgba(26, 28, 48, 0.58);
+  border-color: rgba(255, 255, 255, 0.28);
   transform: translateY(-5px) scale(1.01);
   box-shadow:
-    var(--glass-shadow),
-    0 0 28px rgba(13, 92, 90, 0.12);
+    var(--glass-shadow-md),
+    var(--glass-inset-strong),
+    0 0 32px rgba(13, 92, 90, 0.18);
 }
 
 .offering-card:hover::before {
@@ -661,8 +670,9 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(13, 92, 90, 0.15), rgba(26, 77, 143, 0.15));
-  border: 1px solid rgba(13, 92, 90, 0.2);
+  background: linear-gradient(135deg, rgba(13, 92, 90, 0.22), rgba(26, 77, 143, 0.18));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--glass-inset);
   border-radius: var(--radius-md);
   font-size: 1.5rem;
   color: var(--color-action);
@@ -771,12 +781,12 @@ onUnmounted(() => {
 }
 
 .process-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--glass-border);
+  background: var(--glass-tint-md);
+  backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  -webkit-backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  border: 1px solid var(--glass-border-mid);
   border-radius: var(--radius-lg);
-  box-shadow: var(--glass-shadow);
+  box-shadow: var(--glass-shadow-md), var(--glass-inset);
   padding: 2.5rem 2rem;
   position: relative;
   overflow: hidden;
@@ -784,9 +794,13 @@ onUnmounted(() => {
 }
 
 .process-card:hover {
-  border-color: rgba(13, 92, 90, 0.45);
-  background: rgba(26, 26, 46, 0.55);
+  border-color: rgba(255, 255, 255, 0.28);
+  background: rgba(26, 28, 48, 0.55);
   transform: translateY(-3px);
+  box-shadow:
+    var(--glass-shadow-md),
+    var(--glass-inset-strong),
+    0 0 26px rgba(13, 92, 90, 0.14);
 }
 
 .process-number {
@@ -806,8 +820,9 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(13, 92, 90, 0.12), rgba(26, 77, 143, 0.12));
-  border: 1px solid rgba(13, 92, 90, 0.2);
+  background: linear-gradient(135deg, rgba(13, 92, 90, 0.2), rgba(26, 77, 143, 0.16));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--glass-inset);
   border-radius: var(--radius-md);
   font-size: 1.25rem;
   color: var(--color-action);
@@ -834,10 +849,15 @@ onUnmounted(() => {
 /* Differentiators Section */
 .section-differentiators {
   padding: 4rem 0;
-  background: rgba(26, 26, 46, 0.22);
-  backdrop-filter: blur(8px);
-  -webkit-backdrop-filter: blur(8px);
-  border-bottom: 1px solid var(--glass-border);
+  position: relative;
+  background: rgba(26, 26, 46, 0.14);
+  border-bottom: 1px solid var(--glass-border-soft);
+  overflow: hidden;
+}
+
+.section-differentiators .container {
+  position: relative;
+  z-index: 1;
 }
 
 .differentiators-grid {
@@ -847,22 +867,23 @@ onUnmounted(() => {
 }
 
 .differentiator-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.2);
-  border: 1px solid var(--glass-border);
+  background: var(--glass-tint-md);
+  backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  -webkit-backdrop-filter: blur(var(--glass-blur-md)) saturate(1.5);
+  border: 1px solid var(--glass-border-mid);
   border-radius: var(--radius-lg);
-  box-shadow: var(--glass-shadow);
+  box-shadow: var(--glass-shadow-md), var(--glass-inset);
   padding: 2.5rem 2rem;
   transition: all var(--transition-smooth);
 }
 
 .differentiator-card:hover {
-  border-color: rgba(13, 92, 90, 0.45);
+  border-color: rgba(255, 255, 255, 0.28);
   transform: translateY(-3px);
   box-shadow:
-    var(--glass-shadow),
-    0 0 24px rgba(13, 92, 90, 0.1);
+    var(--glass-shadow-md),
+    var(--glass-inset-strong),
+    0 0 26px rgba(13, 92, 90, 0.14);
 }
 
 .differentiator-icon {
@@ -871,8 +892,9 @@ onUnmounted(() => {
   display: flex;
   align-items: center;
   justify-content: center;
-  background: linear-gradient(135deg, rgba(13, 92, 90, 0.12), rgba(26, 77, 143, 0.12));
-  border: 1px solid rgba(13, 92, 90, 0.2);
+  background: linear-gradient(135deg, rgba(13, 92, 90, 0.2), rgba(26, 77, 143, 0.16));
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: var(--glass-inset);
   border-radius: var(--radius-md);
   font-size: 1.25rem;
   color: var(--color-action);
@@ -899,16 +921,23 @@ onUnmounted(() => {
 /* CTA Section */
 .section-cta {
   padding: 4rem 0;
-  background: var(--color-background);
+  position: relative;
+  background: transparent;
+  overflow: hidden;
+}
+
+.section-cta .container {
+  position: relative;
+  z-index: 1;
 }
 
 .cta-card {
-  background: var(--glass-bg);
-  backdrop-filter: blur(var(--glass-blur)) saturate(1.25);
-  -webkit-backdrop-filter: blur(var(--glass-blur)) saturate(1.25);
-  border: 1px solid var(--glass-border);
-  box-shadow: var(--glass-shadow);
-  border-radius: var(--radius-lg);
+  background: var(--glass-tint-lg);
+  backdrop-filter: blur(var(--glass-blur-lg)) saturate(1.6);
+  -webkit-backdrop-filter: blur(var(--glass-blur-lg)) saturate(1.6);
+  border: 1px solid var(--glass-border-mid);
+  box-shadow: var(--glass-shadow-lg), var(--glass-inset-strong);
+  border-radius: var(--radius-xl);
   padding: 3rem 2rem;
   display: flex;
   align-items: center;
