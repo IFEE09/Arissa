@@ -6,7 +6,7 @@ import { useSeo } from '@/composables/useSeo'
 useSeo(() => ({
   title: 'Blog software empresarial México | Arissa',
   description:
-    'Guías prácticas de software a medida, captación digital para clínicas y automatización de procesos en México.',
+    'Guías prácticas de software a medida, automatización e integración de procesos para empresas en México.',
   path: '/blog',
   image: OG_IMAGE,
   jsonLd: {
@@ -26,7 +26,7 @@ useSeo(() => ({
         <p class="eyebrow">Blog</p>
         <h1>Software empresarial en México</h1>
         <p class="lead">
-          Guías para dueños y operaciones: precios, captación digital, automatización e integración
+          Guías para dueños y operaciones: precios, automatización e integración
           de procesos — sin relleno.
         </p>
       </div>

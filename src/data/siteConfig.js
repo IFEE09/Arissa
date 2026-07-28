@@ -27,11 +27,11 @@ export const PAGE_CTAS = {
     primary: { label: 'Agendar Diagnóstico Técnico', to: '/diagnostico' },
     secondary: { label: 'Ver Proceso', to: '/sistemas-a-medida#proceso' },
   },
-  'captacion-digital-clinicas': {
-    primary: { label: 'Solicitar Diagnóstico de Captación', to: '/diagnostico' },
+  automatizaciones: {
+    primary: { label: 'Solicitar Diagnóstico de Automatización', to: '/diagnostico' },
     secondary: { label: 'Ver Portafolio', to: '/portafolio' },
   },
-  'integracion-procesos': {
+  integraciones: {
     primary: { label: 'Agendar Diagnóstico de Integración', to: '/diagnostico' },
     secondary: { label: 'Contactar por WhatsApp', to: 'whatsapp' },
   },

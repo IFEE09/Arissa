@@ -22,16 +22,16 @@ const router = createRouter({
       props: { slug: 'sistemas-a-medida', schemaType: 'Service' },
     },
     {
-      path: '/captacion-digital-clinicas',
-      name: 'captacion-digital-clinicas',
+      path: '/automatizaciones',
+      name: 'automatizaciones',
       component: SeoPageView,
-      props: { slug: 'captacion-digital-clinicas', schemaType: 'Service' },
+      props: { slug: 'automatizaciones', schemaType: 'Service' },
     },
     {
-      path: '/integracion-procesos',
-      name: 'integracion-procesos',
+      path: '/integraciones',
+      name: 'integraciones',
       component: SeoPageView,
-      props: { slug: 'integracion-procesos', schemaType: 'Service' },
+      props: { slug: 'integraciones', schemaType: 'Service' },
     },
     {
       path: '/diagnostico',
@@ -81,6 +81,14 @@ const router = createRouter({
     {
       path: '/casos-de-exito',
       redirect: '/portafolio',
+    },
+    {
+      path: '/captacion-digital-clinicas',
+      redirect: '/automatizaciones',
+    },
+    {
+      path: '/integracion-procesos',
+      redirect: '/integraciones',
     },
     {
       path: '/about',

@@ -5,14 +5,14 @@ import { blogPostsExtra } from './blogPostsExtra.js'
 export const pages = {
   "sistemas-a-medida": {
     "title": "Sistemas a medida México | Software a medida Arissa",
-    "description": "Software a medida en México para clínicas y empresas. Procesos claros, ticket desde USD 2,000. Diagnóstico acreditable antes de construir.",
+    "description": "Software a medida en México para empresas. Procesos claros, ticket desde USD 2,000. Diagnóstico acreditable antes de construir.",
     "h1": "Sistemas a medida en México: software que se adapta a tu operación",
     "sections": [
       {
         "h2": "Qué es el software a medida (y qué no es)",
         "paragraphs": [
-          "Un sistema a medida es una aplicación diseñada alrededor de cómo trabaja tu empresa o clínica: flujos reales, roles, reglas de negocio y reportes que ya usas (o que deberías usar). No es una plantilla con campos renombrados. En Arissa construimos software a medida en México para equipos que ya intentaron encajar su operación en herramientas genéricas y terminaron con hojas de cálculo, capturas dobles y procesos que dependen de una o dos personas.",
-          "El software genérico sirve cuando tu proceso es estándar. Cuando tu diferenciador está en cómo atiendes pacientes, cómo cotizas, cómo cierras pólizas o cómo controlas inventario por sucursal, forzar un SaaS genérico suele costar más en fricción operativa que lo que ahorras en licencia. El punto de partida no es “qué tecnología está de moda”, sino qué decisión o cuello de botella quieres resolver con datos confiables y menos trabajo manual.",
+          "Un sistema a medida es una aplicación diseñada alrededor de cómo trabaja tu empresa: flujos reales, roles, reglas de negocio y reportes que ya usas (o que deberías usar). No es una plantilla con campos renombrados. En Arissa construimos software a medida en México para equipos que ya intentaron encajar su operación en herramientas genéricas y terminaron con hojas de cálculo, capturas dobles y procesos que dependen de una o dos personas.",
+          "El software genérico sirve cuando tu proceso es estándar. Cuando tu diferenciador está en cómo atiendes clientes, cómo cotizas, cómo cierras pólizas o cómo controlas inventario por sucursal, forzar un SaaS genérico suele costar más en fricción operativa que lo que ahorras en licencia. El punto de partida no es “qué tecnología está de moda”, sino qué decisión o cuello de botella quieres resolver con datos confiables y menos trabajo manual.",
           "En la práctica, un sistema a medida puede ser un portal interno, un CRM especializado, una capa de agenda y facturación, un módulo de cotización, un panel de operaciones o la integración entre varias herramientas que hoy no se hablan. Lo importante es el alcance controlado: mejor un primer entregable que libera tiempo y reduce errores, que un “sistema total” que nunca termina.",
           "En México, el software a medida también implica decisiones de hosting, privacidad y continuidad: ¿quién administra usuarios cuando alguien sale de la empresa? ¿Cómo se respaldan los datos clínicos o comerciales? ¿Qué pasa si mañana necesitas un reporte nuevo? Un proveedor serio responde eso en el alcance, no con frases de “escalabilidad”. En Arissa dejamos explícito qué queda en fase 1, qué es mantenimiento y qué es una fase nueva. Esa claridad evita el típico conflicto de “pensé que venía incluido”."
         ]
@@ -54,7 +54,7 @@ export const pages = {
         "h2": "Qué entregamos y cómo medimos éxito",
         "paragraphs": [
           "Entregamos software en producción (o en ambiente listo para producción), accesos por rol, capacitación breve al equipo clave y un plan de siguientes fases. El éxito no es “tener app”; es reducir pasos manuales, centralizar información y poder responder preguntas de negocio sin armar Excel a las 11 pm.",
-          "Ejemplos de métricas: tiempo promedio para registrar un lead o paciente, porcentaje de citas confirmadas, número de capturas duplicadas, tiempo para generar un reporte semanal, errores de inventario por mes. Definimos 2–3 métricas por fase para no dispersar el proyecto."
+          "Ejemplos de métricas: tiempo promedio para registrar un lead o cliente, porcentaje de citas u órdenes confirmadas, número de capturas duplicadas, tiempo para generar un reporte semanal, errores de inventario por mes. Definimos 2–3 métricas por fase para no dispersar el proyecto."
         ]
       }
     ],
@@ -77,94 +77,90 @@ export const pages = {
       },
       {
         "q": "¿Trabajan solo en Ciudad de México?",
-        "a": "Atendemos clínicas y empresas en México de forma remota y con sesiones de descubrimiento estructuradas. La ubicación importa menos que la claridad del proceso y los datos."
+        "a": "Atendemos empresas en México de forma remota y con sesiones de descubrimiento estructuradas. La ubicación importa menos que la claridad del proceso y los datos."
       }
     ],
     "ctaTitle": "¿Necesitas un sistema a medida, no otra licencia genérica?",
     "ctaText": "Cuéntanos el proceso que hoy vive en Excel o WhatsApp. Te proponemos alcance, fases y un camino realista desde USD 2,000, con diagnóstico acreditable si aplica."
   },
-  "captacion-digital-clinicas": {
-    "title": "Captación digital clínicas México | Más pacientes Arissa",
-    "description": "Captación digital para clínicas en México: landing pages, agenda, CRM y seguimiento. Menos leads perdidos, más citas confirmadas.",
-    "h1": "Captación digital para clínicas en México: de lead a cita confirmada",
+  "automatizaciones": {
+    "title": "Automatización de procesos México | Arissa",
+    "description": "Automatización de tareas y flujos repetitivos en México: recordatorios, documentos, aprobaciones y alertas. Menos trabajo manual, desde USD 2,000.",
+    "h1": "Automatizaciones para empresas en México: menos trabajo manual, más consistencia",
     "sections": [
       {
-        "h2": "El problema real de captar pacientes online",
+        "h2": "Qué es automatizar (y qué no resuelve)",
         "paragraphs": [
-          "Muchas clínicas invierten en anuncios o en presencia en Google, pero el embudo se rompe después del clic: la landing no responde la duda del paciente, el formulario no llega al área correcta, nadie da seguimiento o la agenda vive en un cuaderno. Captación digital no es “tener Facebook”; es un sistema donde la demanda llega, se califica, se agenda y se mide.",
-          "En México, el paciente compara rápido: tiempos de respuesta, claridad de precios o rangos, ubicación, especialidades y facilidad para agendar. Si tu competencia responde en minutos y tú en dos días, pierdes aunque tu clínica sea mejor. La captación digital bien hecha reduce esa latencia y da visibilidad al dueño o al coordinador: cuántos leads entraron, cuántos se contactaron, cuántos agendaron y cuántos llegaron.",
-          "Arissa diseña y construye piezas concretas: landing pages orientadas a conversión, formularios con validación, CRM clínico ligero o integración a tu CRM actual, agenda con estados (nuevo, contactado, confirmado, no-show) y recordatorios. El objetivo es operativo: más pacientes que llegan, no solo más “leads en la bandeja”.",
-          "También hay un tema cultural interno: si el incentivo del equipo es “cerrar la bandeja”, no “confirmar citas de calidad”, el sistema solo reflejará ese sesgo. Por eso alineamos estados y reportes con lo que dirección quiere ver: pacientes que llegan y, cuando aplica, tratamientos que inician. La captación digital madura une marketing y operación en un mismo tablero."
+          "Automatizar es tomar una tarea repetitiva basada en reglas —enviar un recordatorio, generar un documento, avisar cuando algo cruza un umbral— y quitarle el paso manual. No es “inteligencia artificial mágica”: es una regla explícita que se ejecuta sola, cada vez, sin depender de que alguien se acuerde de hacerlo.",
+          "Es distinto de integrar y de construir un sistema a medida. Integrar conecta varios sistemas para que los datos fluyan entre ellos; un sistema a medida construye algo nuevo cuando no existe una herramienta base. Automatizar, en cambio, ataca una tarea puntual dentro de un proceso que ya existe, aunque a veces viva dentro de una integración o de un sistema más grande.",
+          "Por eso suele ser el punto de entrada con retorno más rápido: no requiere rediseñar todo tu stack, solo identificar qué tarea se repite igual cada vez y quitarle el trabajo manual. Si tu equipo hace lo mismo cada lunes, cada vez que entra un pedido o cada vez que vence una fecha, probablemente hay una automatización esperando ahí."
         ]
       },
       {
-        "h2": "Landing pages que convierten (sin frases vacías)",
+        "h2": "Qué solemos automatizar",
         "paragraphs": [
-          "Una landing útil responde: qué atención ofreces, para quién, dónde, cómo agendar y qué pasa después del envío. Evitamos bloques genéricos y nos enfocamos en especialidades, zonas de cobertura, pruebas o tratamientos concretos, y llamadas a acción claras (agendar, WhatsApp, llamar).",
-          "Técnicamente cuidamos velocidad, formularios cortos, tracking básico (UTM, eventos de conversión) y mensajes de confirmación. Si el paciente no sabe si su solicitud llegó, vuelve a llamar o se va. La landing no sustituye al médico; ordena la demanda para que el equipo clínico no se ahogue en mensajes desordenados."
+          "Trabajamos automatizaciones concretas, con alcance cerrado y regla de negocio explícita. No vendemos “automatización total de tu empresa”; vendemos tareas puntuales que hoy le cuestan horas a tu equipo."
         ],
         "h3s": [
           {
-            "h3": "Qué suele incluir una primera fase",
+            "h3": "Ejemplos frecuentes",
             "paragraphs": [
-              "Una o más landings por servicio o sede, formulario conectado a CRM o hoja controlada, notificación al equipo, estados de seguimiento y un tablero simple de conversión. Luego se agregan automatizaciones: recordatorios, reasignación si nadie responde, y reportes semanales."
+              "Recordatorios y confirmaciones por WhatsApp o correo. Generación de documentos: cotizaciones, contratos, reportes en PDF o Excel. Flujos de aprobación: solicitudes de gasto, descuentos, cambios que hoy se resuelven por chat. Alertas por umbral: inventario bajo, factura por vencer, SLA en riesgo. Tareas programadas: reportes semanales, respaldos, limpieza o normalización de datos."
             ]
           }
         ]
       },
       {
-        "h2": "Agenda + CRM: el núcleo de la captación",
+        "h2": "Cómo trabajamos una automatización",
         "paragraphs": [
-          "Sin agenda confiable, la captación digital genera fricción: doble booking, huecos mal aprovechados y pacientes que “pensaron que ya tenían cita”. Un CRM clínico (aunque sea ligero) guarda el historial de contacto: origen del lead, notas, consentimiento, seguimiento y resultado.",
-          "Integramos agenda con estados y, cuando aplica, con recordatorios por WhatsApp o correo. El personal ve la cola de pendientes; la dirección ve embudo y fuentes. Eso permite decidir si conviene invertir más en ads o arreglar primero el follow-up interno.",
-          "También atacamos el no-show: confirmaciones, listas de espera y reglas simples de reprogramación. No es magia de marketing; es operación digital aplicada a la clínica.",
-          "En clínicas con varias especialidades, el enrutamiento importa: un lead de ortodoncia no debe perderse en la cola de medicina general. Reglas simples por sede, tratamiento o horario evitan ese hoyo. Si tu volumen es bajo, basta con asignación manual disciplinada; si crece, automatizamos sin perder el criterio clínico mínimo que recepción necesita para calificar."
+          "Primero medimos el costo actual: cuántas horas a la semana, cuántos errores, quién lo hace y qué pasa si esa persona falta. Luego escribimos la regla de negocio en lenguaje simple —qué dispara la automatización, qué hace exactamente, qué excepción existe— porque una regla ambigua produce una automatización que falla en silencio.",
+          "Implementamos con logs visibles: qué se ejecutó, cuándo, con qué resultado. Corremos en paralelo con el proceso manual antes de apagarlo, para comparar resultados y ganar confianza. Solo entonces el equipo deja de hacerlo a mano.",
+          "El ticket mínimo es USD 2,000. Automatizaciones acotadas (un flujo, una regla) suelen resolverse en un sprint de 2–4 semanas; varias automatizaciones relacionadas se cotizan por fases. El diagnóstico acreditable (USD 200–500) ayuda cuando no está claro por dónde empezar."
         ]
       },
       {
-        "h2": "Adquisición de pacientes con métricas útiles",
+        "h2": "Automatización vs integración vs sistema a medida",
         "paragraphs": [
-          "Medimos lo que importa: costo por lead (si hay ads), tasa de contacto en menos de X horas, tasa de agendado, tasa de asistencia y, cuando es posible, valor estimado por tipo de servicio. Sin esas métricas, “captación digital” se vuelve opinión.",
-          "Empezamos con un alcance cerrado (ticket mínimo USD 2,000) para no construir un hospital digital de golpe. Primero estabilizamos captura y seguimiento; después optimizamos canales. Si ya tienes Google Ads o Meta Ads, conectamos el embudo para que el gasto deje de ser una caja negra."
+          "Si el dolor es “esta tarea la hacemos igual cada vez y nos quita horas”, es automatización. Si el dolor es “tenemos varios sistemas que no se hablan y copiamos datos a mano entre ellos”, es integración. Si el dolor es “no existe una herramienta que modele cómo trabajamos”, es un sistema a medida.",
+          "En la práctica se combinan: una automatización de recordatorios puede vivir dentro de una integración entre CRM y WhatsApp, o dentro de un sistema a medida que ya construimos. Empezamos por la tarea de mayor impacto, no por la etiqueta del servicio."
         ]
       },
       {
-        "h2": "Cómo trabajamos con clínicas",
+        "h2": "Riesgos que evitamos",
         "paragraphs": [
-          "Mapeamos el viaje del paciente desde el primer contacto hasta la cita. Identificamos quién responde, en qué horario, qué información pide el área médica y qué datos deben quedar registrados. Diseñamos el flujo mínimo viable y lo implementamos con pruebas reales.",
-          "Capacitamos al personal en el uso diario: no sirve un CRM que nadie abre. Definimos dueños del proceso (recepción, coordinación, marketing) y un ritual corto de revisión semanal de embudo. Así la captación digital se sostiene sin depender de un solo “genio” interno."
+          "La automatización opaca es el error más común: un “bot” que nadie entiende y que falla sin avisar. Por eso cada automatización queda documentada, con logs y con un responsable que puede revisar qué pasó. Evitamos reglas ambiguas (“notificar cuando sea urgente” sin definir qué es urgente) y evitamos apagar el proceso manual antes de validar resultados reales."
         ]
       }
     ],
     "faq": [
       {
-        "q": "¿La captación digital reemplaza a recepción?",
-        "a": "No. Ordena y acelera el trabajo de recepción y coordinación: menos leads perdidos, más seguimiento visible y agenda con estados claros."
+        "q": "¿Qué diferencia una automatización de una integración?",
+        "a": "La automatización quita el paso manual de una tarea puntual con regla clara. La integración conecta varios sistemas para que los datos fluyan entre ellos. Muchas veces conviven en el mismo flujo."
       },
       {
-        "q": "¿Necesito anuncios pagos para empezar?",
-        "a": "No necesariamente. Primero arreglamos landing, formulario, CRM y tiempos de respuesta. Luego, si el embudo convierte, tiene sentido escalar inversión en ads."
+        "q": "¿Cuánto cuesta automatizar una tarea?",
+        "a": "El ticket mínimo es USD 2,000. Una automatización acotada suele caber en ese rango; varias automatizaciones relacionadas se cotizan por fases tras el diagnóstico."
       },
       {
-        "q": "¿Pueden integrar WhatsApp?",
-        "a": "Sí, como canal de notificación o seguimiento, según tu operación y las APIs/herramientas disponibles. Lo importante es no perder el registro en CRM."
+        "q": "¿Necesito cambiar de herramientas para automatizar?",
+        "a": "Casi nunca. Trabajamos sobre las herramientas que ya usas —correo, WhatsApp, hojas de cálculo, tu CRM— y automatizamos la tarea encima de ellas."
       },
       {
-        "q": "¿Cuánto cuesta un proyecto de captación para clínicas?",
-        "a": "Partimos desde USD 2,000 según alcance. Landings + CRM ligero + agenda/seguimiento suelen ser una primera fase; canales y automatizaciones avanzadas van después."
+        "q": "¿Qué pasa si la automatización falla?",
+        "a": "Queda registrada en logs con alerta. Diseñamos manejo de errores visible: qué falló, cuándo y cómo reprocesar, en vez de un fallo silencioso."
       },
       {
-        "q": "¿Trabajan con clínicas multi-sede?",
-        "a": "Sí. Priorizamos reglas por sede, especialidad y equipo, para que los leads lleguen al lugar correcto y los reportes se puedan comparar."
+        "q": "¿Cuánto tardan en implementar una automatización?",
+        "a": "Una tarea acotada suele resolverse en un sprint de 2–4 semanas, incluyendo la validación en paralelo con el proceso manual."
       }
     ],
-    "ctaTitle": "¿Pierdes pacientes entre el clic y la cita?",
-    "ctaText": "Revisamos tu embudo actual y te proponemos landing, agenda y CRM con métricas claras. Ticket desde USD 2,000. Escríbenos y agenda un diagnóstico."
+    "ctaTitle": "¿Tu equipo repite la misma tarea cada semana?",
+    "ctaText": "Cuéntanos qué tarea manual les quita más horas. Te proponemos una automatización acotada desde USD 2,000, con diagnóstico acreditable si el alcance es amplio."
   },
-  "integracion-procesos": {
-    "title": "Integración de procesos México | Automatización Arissa",
-    "description": "Integración de procesos y automatización en México: conecta CRM, hojas de cálculo y ERP. Menos captura doble, datos confiables.",
-    "h1": "Integración de procesos y automatización en México",
+  "integraciones": {
+    "title": "Integración de sistemas México | Arissa",
+    "description": "Integración de sistemas en México: conecta CRM, hojas de cálculo y ERP. Menos captura doble, datos confiables, desde USD 2,000.",
+    "h1": "Integraciones para empresas en México: que tus sistemas se hablen",
     "sections": [
       {
         "h2": "Por qué fallan los procesos aunque “tengas sistemas”",
@@ -203,7 +199,7 @@ export const pages = {
       {
         "h2": "Resultados esperados",
         "paragraphs": [
-          "Menos tiempo en captura manual, menos inconsistencias entre áreas, reportes más cercanos a tiempo real y capacidad de escalar operación sin contratar solo para “pasar datos”. En clínicas, esto puede ser lead → expediente → agenda. En empresas, cotización → orden → facturación → seguimiento.",
+          "Menos tiempo en captura manual, menos inconsistencias entre áreas, reportes más cercanos a tiempo real y capacidad de escalar operación sin contratar solo para “pasar datos”. Un ejemplo típico: cotización → orden → facturación → seguimiento, sin que nadie copie el mismo dato dos veces.",
           "Medimos éxito con indicadores simples: número de capturas duplicadas eliminadas, tiempo de ciclo de un pedido o una cotización, porcentaje de registros sincronizados sin intervención, y tiempo de detección de fallas."
         ]
       },
@@ -257,7 +253,7 @@ export const pages = {
       {
         "h2": "Qué incluye",
         "paragraphs": [
-          "Sesiones de descubrimiento con stakeholders clave (operación, comercial, clínica/administración, TI si existe). Revisión de herramientas actuales (CRM, ERP, hojas, agendas, WhatsApp como canal crítico). Muestreo de flujos reales: cómo se captura un lead, cómo se agenda, cómo se cotiza, cómo se factura, cómo se reporta.",
+          "Sesiones de descubrimiento con stakeholders clave (operación, comercial, administración, TI si existe). Revisión de herramientas actuales (CRM, ERP, hojas, agendas, WhatsApp como canal crítico). Muestreo de flujos reales: cómo se captura un lead, cómo se agenda, cómo se cotiza, cómo se factura, cómo se reporta.",
           "Análisis de fricciones: doble captura, falta de permisos, reportes manuales, cuellos de botella de respuesta, deuda de datos. Evaluación de opciones: configurar mejor lo que ya tienes, integrar, o construir software a medida. Criterios de decisión con trade-offs explícitos (tiempo, costo, riesgo, dependencia de proveedores).",
           "Entregable escrito: resumen ejecutivo, mapa as-is / to-be sugerido, backlog priorizado, riesgos y supuestos, y propuesta de fase 1 alineada a impacto. Si aplica, estimamos rangos para implementación (respetando nuestro ticket mínimo de USD 2,000 en proyectos de construcción).",
           "También revisamos dependencias humanas: procesos que solo conoce una persona, archivos locales, y accesos compartidos inseguros. Eso entra al mapa de riesgos porque un sistema nuevo no arregla un bus factor de 1. El plan de fases puede incluir estabilización operativa además de código."
@@ -282,7 +278,7 @@ export const pages = {
       {
         "h2": "Quién debería pedirlo",
         "paragraphs": [
-          "Clínicas que invierten en marketing pero no miden citas reales. Empresas con Excel crítico y miedo a romperlo. Equipos que ya compraron un SaaS y no lo usan. Direcciones que reciben tres versiones distintas del mismo KPI. Si estás por firmar un desarrollo grande sin mapa de procesos, el diagnóstico es especialmente útil.",
+          "Empresas que invierten en marketing pero no miden ventas reales. Empresas con Excel crítico y miedo a romperlo. Equipos que ya compraron un SaaS y no lo usan. Direcciones que reciben tres versiones distintas del mismo KPI. Si estás por firmar un desarrollo grande sin mapa de procesos, el diagnóstico es especialmente útil.",
           "Si ya tienes RFPs enormes y arquitectura definida por un comité, quizás no necesitas este formato. Si estás en modo “sabemos que duele pero no sabemos por dónde empezar”, sí."
         ]
       },
@@ -362,7 +358,7 @@ export const pages = {
         "h2": "Nuestro proceso visible en portafolio",
         "paragraphs": [
           "1) Problema y métrica. 2) Alcance de fase 1. 3) Prototipo o flujos clave con usuarios. 4) Implementación y datos iniciales. 5) Capacitación corta. 6) Medición a 30 días. 7) Backlog priorizado. Publicamos y discutimos casos con ese marco para que sepas qué comprarías realmente.",
-          "Si tu industria no es reaseguros ni uniformes, el patrón aplica igual: clínicas, distribución, servicios B2B, operaciones internas. Lo que cambia es el dominio; lo que no cambia es la disciplina de alcance.",
+          "Si tu industria no es reaseguros ni uniformes, el patrón aplica igual: distribución, servicios B2B, retail, operaciones internas. Lo que cambia es el dominio; lo que no cambia es la disciplina de alcance.",
           "En ambos casos tipo, el go-live no es el final: hay una ventana de hiperatención donde corregimos textos, validaciones molestas y permisos. Esa ventana está presupuestada. Saltarla es la forma más rápida de matar un buen desarrollo con una mala primera semana de uso."
         ]
       },
@@ -400,22 +396,22 @@ export const pages = {
   },
   "sobre-arissa": {
     "title": "Consultora software México | Sobre Arissa",
-    "description": "Arissa es consultora de software en México: sistemas a medida para clínicas y empresas. Proceso claro, ticket desde USD 2,000.",
+    "description": "Arissa es consultora de automatizaciones, integraciones y sistemas a medida en México. Proceso claro, ticket desde USD 2,000.",
     "h1": "Arissa: consultora de software a medida en México",
     "sections": [
       {
         "h2": "Misión",
         "paragraphs": [
-          "Ayudamos a clínicas y empresas en México a operar con software que refleja su proceso real: menos fricción manual, datos confiables y sistemas que el equipo sí usa. Construimos a medida cuando hace falta, integramos cuando ya hay herramientas útiles, y diagnosticamos antes de gastar de más.",
+          "Ayudamos a empresas en México a operar con software que refleja su proceso real: menos fricción manual, datos confiables y sistemas que el equipo sí usa. Automatizamos tareas repetitivas, integramos cuando ya hay herramientas útiles, y construimos a medida cuando hace falta.",
           "No vendemos humo de transformación. Vendemos alcance cerrado, entregables en producción y criterios de éxito explícitos. Si el problema no es de software, lo decimos. Si el presupuesto no alcanza para el alcance soñado, priorizamos.",
-          "Operamos con la hipótesis de que el software debe reducir incertidumbre gerencial: menos “creo que”, más “aquí está el número”. Eso aplica igual a una clínica que mira citas confirmadas y a una empresa que mira pedidos en riesgo. La misión se ejecuta proyecto a proyecto, con cortes de alcance, no con manifiestos."
+          "Operamos con la hipótesis de que el software debe reducir incertidumbre gerencial: menos “creo que”, más “aquí está el número”. Eso aplica igual a una empresa que mira pedidos en riesgo y a una que mira tareas pendientes de aprobar. La misión se ejecuta proyecto a proyecto, con cortes de alcance, no con manifiestos."
         ]
       },
       {
         "h2": "Qué nos diferencia",
         "paragraphs": [
           "Enfoque operativo, no cosmético. Preferimos un módulo que ahorra 10 horas semanales a un “ecosistema” que nadie adopta. Ticket mínimo USD 2,000: filtra pedidos que no permiten calidad mínima. Diagnóstico acreditable (USD 200–500) para decidir con información.",
-          "Trabajo por fases con métricas. Documentación suficiente para operar. Comunicación directa: riesgos dichos a tiempo. Experiencia cruzando captación digital clínica, integración de procesos y sistemas internos de negocio (desde flujos tipo reaseguros hasta operaciones de producto con muchas variantes).",
+          "Trabajo por fases con métricas. Documentación suficiente para operar. Comunicación directa: riesgos dichos a tiempo. Experiencia cruzando automatizaciones, integración de sistemas y sistemas a medida de negocio (desde flujos tipo reaseguros hasta operaciones de producto con muchas variantes).",
           "Somos una consultora de software en México que puede hablar con dirección y con el usuario de línea: recepción, analistas, comerciales, operaciones. El sistema tiene que sobrevivir el lunes a las 9 am, no solo la demo del viernes.",
           "También nos diferencia el rechazo a jerga vacía. No prometemos “transformación digital integral” ni “soluciones holísticas”. Prometemos un entregable, una fecha tentativa con supuestos, y una conversación honesta cuando el supuesto se rompe. En una consultora de software en México eso debería ser normal; en la práctica es escaso. Nuestros diferenciales se notan en la propuesta: exclusiones claras, riesgos nombrados y criterios de aceptación que un no-técnico puede verificar."
         ]
@@ -439,9 +435,9 @@ export const pages = {
       {
         "h2": "Para quién somos buen fit",
         "paragraphs": [
-          "Clínicas que quieren captación digital medible. Empresas con CRM/ERP/Excel desconectados. Operaciones con reglas propias que el SaaS no cubre. Equipos dispuestos a probar con usuarios reales y a cortar alcance para llegar a producción.",
+          "Empresas con tareas manuales repetitivas que se pueden automatizar. Empresas con CRM/ERP/Excel desconectados. Operaciones con reglas propias que el SaaS no cubre. Equipos dispuestos a probar con usuarios reales y a cortar alcance para llegar a producción.",
           "Mal fit: quien busca el desarrollo más barato del mercado sin mantenimiento, quien quiere “una app como Uber en dos semanas”, o quien no puede dar acceso a procesos reales. Preferimos no firmar eso.",
-          "Si eres una clínica que quiere crecer con captación medible, o una empresa cansada de reconciliar tres Excel cada viernes, encajamos. Si buscas un partner que te diga “sí” a todo el alcance el día uno, no. Preferimos una relación larga basada en fases que funcionan a una firma grande que termina en resentimiento. Esa selectividad protege tu presupuesto y nuestra capacidad de cumplir."
+          "Si eres una empresa cansada de reconciliar tres Excel cada viernes, o de repetir la misma tarea manual cada semana, encajamos. Si buscas un partner que te diga “sí” a todo el alcance el día uno, no. Preferimos una relación larga basada en fases que funcionan a una firma grande que termina en resentimiento. Esa selectividad protege tu presupuesto y nuestra capacidad de cumplir."
         ]
       },
       {
@@ -455,7 +451,7 @@ export const pages = {
     "faq": [
       {
         "q": "¿Arissa es una agencia de marketing?",
-        "a": "No. Somos consultora de software. En clínicas podemos construir el stack de captación (landing, CRM, agenda), pero el foco es sistema y operación, no creatividades de ads."
+        "a": "No. Somos consultora de software. Automatizamos, integramos y construimos sistemas a medida; el foco es sistema y operación, no creatividades de ads."
       },
       {
         "q": "¿Trabajan remoto en todo México?",
@@ -479,17 +475,17 @@ export const pages = {
   },
   "contacto": {
     "title": "Contacto Arissa | Software a medida México",
-    "description": "Contacta a Arissa para software a medida, captación clínica e integraciones en México. Ticket desde USD 2,000. Diagnóstico acreditable.",
+    "description": "Contacta a Arissa para automatizaciones, integraciones y software a medida en México. Ticket desde USD 2,000. Diagnóstico acreditable.",
     "h1": "Contacto: hablemos de tu proceso y tu software",
     "sections": [
       {
         "h2": "Qué necesitamos para responderte bien",
         "paragraphs": [
-          "Cuéntanos qué tipo de organización eres (clínica, empresa, operación interna), qué dolor concreto tienes (leads perdidos, doble captura, reportes manuales, reglas que el SaaS no cubre) y qué herramientas usas hoy. Con 8–12 líneas serias basta; no hace falta un RFP.",
+          "Cuéntanos qué tipo de organización eres (empresa, operación interna), qué dolor concreto tienes (leads perdidos, doble captura, reportes manuales, reglas que el SaaS no cubre) y qué herramientas usas hoy. Con 8–12 líneas serias basta; no hace falta un RFP.",
           "Indica presupuesto aproximado o si quieres empezar por diagnóstico (USD 200–500). Menciona plazos reales: “para ayer” sin alcance no se puede cotizar con honestidad. Si hay restricción de stack (ERP X, CRM Y), anótalo.",
           "Respondemos con siguientes pasos: preguntas de clarificación, invitación a diagnóstico, o borrador de fase 1 cuando el problema ya está acotado. El ticket mínimo de proyectos es USD 2,000.",
-          "Si manejas datos personales o de salud, indícalo desde el primer mensaje. Eso cambia el diseño de accesos, bitácoras y almacenamiento. No pedimos historias clínicas en el correo de contacto; sí necesitamos saber el nivel de sensibilidad para proponerte un camino responsable.",
-          "Ejemplo de mensaje útil: “Somos clínica de [especialidad] en [ciudad], recibimos leads por Instagram y Google, respondemos tarde, agenda en Calendar, no hay CRM. Queremos medir citas confirmadas y bajar no-shows. Presupuesto orientado a fase 1 desde USD 2,000; abiertos a diagnóstico.” Con eso podemos contestar con un plan concreto en lugar de un interrogatorio eterno."
+          "Si manejas datos sensibles (personales, financieros, de salud), indícalo desde el primer mensaje. Eso cambia el diseño de accesos, bitácoras y almacenamiento. No pedimos bases de datos en el correo de contacto; sí necesitamos saber el nivel de sensibilidad para proponerte un camino responsable.",
+          "Ejemplo de mensaje útil: “Somos empresa de [industria] en [ciudad], cotizamos por WhatsApp y hoja de cálculo, hay captura duplicada entre ventas y almacén, y armamos el reporte semanal a mano. Queremos automatizar el reporte y conectar ventas con inventario. Presupuesto orientado a fase 1 desde USD 2,000; abiertos a diagnóstico.” Con eso podemos contestar con un plan concreto en lugar de un interrogatorio eterno."
         ]
       },
       {
@@ -503,7 +499,7 @@ export const pages = {
       {
         "h2": "Qué puedes contratar desde el primer contacto",
         "paragraphs": [
-          "Diagnóstico de software empresarial (1–2 semanas, acreditable). Fase 1 de sistema a medida. Captación digital para clínicas (landing + CRM/agenda). Integración de procesos (CRM, sheets, ERP). Soporte evolutivo si ya eres cliente.",
+          "Diagnóstico de software empresarial (1–2 semanas, acreditable). Automatización de una tarea repetitiva. Integración entre sistemas (CRM, sheets, ERP). Fase 1 de sistema a medida. Soporte evolutivo si ya eres cliente.",
           "Si no somos buen fit, te lo decimos y, cuando podamos, sugerimos un camino alternativo (configurar mejor tu SaaS, reducir alcance, o esperar a tener dueño interno del proceso).",
           "También puedes pedirnos solo una segunda opinión sobre una cotización que ya tienes: revisar supuestos, riesgos omitidos y señales de scope peligroso. A veces el mejor siguiente paso es no firmar todavía. Esa conversación cabe en un diagnóstico o en una revisión acotada según el caso."
         ],
@@ -511,7 +507,7 @@ export const pages = {
           {
             "h3": "Preparación para la primera llamada",
             "paragraphs": [
-              "Ten a la mano: ejemplo de un caso real (un paciente/lead/pedido), pantallazos de herramientas actuales y la métrica que más te duele. Eso acorta semanas de emails."
+              "Ten a la mano: ejemplo de un caso real (un lead/pedido/cliente), pantallazos de herramientas actuales y la métrica que más te duele. Eso acorta semanas de emails."
             ]
           }
         ]
@@ -519,8 +515,8 @@ export const pages = {
       {
         "h2": "Privacidad y datos",
         "paragraphs": [
-          "Tratamos la información que compartes como confidencial y la usamos para evaluar y proponer. No pedimos accesos productivos hasta tener acuerdo claro. En diagnóstico e implementación definimos manejo de datos sensibles, especialmente en contextos clínicos.",
-          "No uses el formulario de contacto para pegar bases de pacientes o clientes. Describe el problema en abstracto o con datos ficticios de ejemplo. Cuando exista NDA o contrato, definimos transferencias seguras. Si tu industria tiene obligaciones específicas (salud, financieros, etc.), menciónalas para diseñar controles desde el inicio y no como parche de última hora."
+          "Tratamos la información que compartes como confidencial y la usamos para evaluar y proponer. No pedimos accesos productivos hasta tener acuerdo claro. En diagnóstico e implementación definimos manejo de datos sensibles, especialmente en contextos regulados (salud, financiero).",
+          "No uses el formulario de contacto para pegar bases de clientes. Describe el problema en abstracto o con datos ficticios de ejemplo. Cuando exista NDA o contrato, definimos transferencias seguras. Si tu industria tiene obligaciones específicas (salud, financieros, etc.), menciónalas para diseñar controles desde el inicio y no como parche de última hora."
         ]
       },
       {
@@ -572,7 +568,7 @@ const blogPostsBase = [
         "paragraphs": [
           "Si buscas cuánto cuesta software a medida en México en 2026, probablemente ya te topaste con cifras de miles a cientos de miles de pesos (o dólares) sin contexto. Esa dispersión no es casual: “software a medida” puede significar un formulario con tablero o una plataforma multi-sucursal con integraciones a ERP y facturación. Sin definir alcance, cualquier número es marketing.",
           "Esta guía explica rangos conceptuales, variables que mueven el costo, diferencias frente a SaaS, y cómo armar un presupuesto usable. En Arissa el ticket mínimo es USD 2,000; no porque sea un número mágico, sino porque por debajo es difícil entregar algo estable, seguro y adoptado. También usamos diagnóstico acreditable (USD 200–500) para no cotizar a ciegas.",
-          "Esta nota está escrita para dueños, gerentes de operaciones y líderes clínicos que deben decidir con presupuesto finito. No reemplaza una cotización formal, pero sí te da criterios para detectar propuestas débiles y para preparar un brief que reduzca idas y vueltas. Si al terminar aún no sabes por dónde empezar, el diagnóstico de 1–2 semanas suele ser el paso de menor arrepentimiento."
+          "Esta nota está escrita para dueños, gerentes de operaciones y líderes de área que deben decidir con presupuesto finito. No reemplaza una cotización formal, pero sí te da criterios para detectar propuestas débiles y para preparar un brief que reduzca idas y vueltas. Si al terminar aún no sabes por dónde empezar, el diagnóstico de 1–2 semanas suele ser el paso de menor arrepentimiento."
         ]
       },
       {
@@ -634,84 +630,6 @@ const blogPostsBase = [
       }
     ],
     "ctaText": "Si quieres un rango realista para tu caso, agenda un diagnóstico acreditable o envía tu proceso actual. En Arissa cotizamos por fases desde USD 2,000 con supuestos claros."
-  },
-  {
-    "slug": "captacion-digital-clinicas-mas-pacientes",
-    "title": "Captación digital para clínicas: más pacientes",
-    "description": "Guía práctica de captación digital para clínicas en México: landing, CRM, agenda, métricas y cómo dejar de perder pacientes.",
-    "datePublished": "2026-07-15",
-    "keyword": "captación digital clínicas",
-    "leadMagnet": "plantilla-diagnostico-captacion-clinicas",
-    "sections": [
-      {
-        "h2": "Introducción: más pacientes no es más anuncios a ciegas",
-        "paragraphs": [
-          "La captación digital para clínicas se malinterpreta como “subir el presupuesto de Meta o Google”. A veces hace falta inversión; casi siempre hace falta un embudo que no pierda al paciente entre el clic y la silla de espera. Esta guía práctica ordena piezas: landing, respuesta, CRM, agenda, confirmación y medición.",
-          "Si tu clínica en México ya recibe mensajes y llamadas desordenadas, el primer ROI suele estar en operaciones digitales, no en creatividades nuevas. Arissa construye esas piezas con ticket desde USD 2,000 por fase, porque un “formulario suelto” no cambia la tasa de citas.",
-          "Esta guía está pensada para dueños de clínica, coordinadores de recepción y responsables de marketing de servicios de salud en México. No necesitas un hospital digital para empezar. Necesitas un embudo mínimo que no pierda gente. Si ya tienes un sitio web lento, formularios rotos o tres calendarios, empieza ahí: la captación digital castiga la fricción técnica igual que castiga la fricción humana."
-        ]
-      },
-      {
-        "h2": "El problema: demanda sin sistema",
-        "paragraphs": [
-          "Síntomas comunes: leads en Instagram sin dueño, WhatsApp como base de datos, agenda en papel o en un Google Calendar sin estados, nadie mide tiempo de primera respuesta, y el médico se entera de no-shows cuando ya está el hueco vacío. Marketing culpa a recepción; recepción culpa a marketing; dirección solo ve “no hay pacientes suficientes”.",
-          "Otro problema: landings que hablan de la clínica en abstracto pero no ayudan a decidir (servicios, zona, cómo agendar, qué sigue después). El paciente abandona. O deja el dato y nadie lo contacta en la primera hora crítica.",
-          "Sin CRM —aunque sea ligero— no hay aprendizaje: no sabes qué campaña trae pacientes que asisten, qué sede convierte mejor, ni qué tratamiento tiene mejor show-up. Estás volando instrumentos.",
-          "En sedes múltiples, el caos se multiplica: leads llegan al inbox incorrecto, horarios no se sincronizan y los reportes mezclan peras con manzanas. La captación digital multi-sede exige catálogo de sedes/servicios y reglas de enrutamiento desde el día uno, aunque la automatización sea simple. Empezar “luego lo vemos” es regalar pacientes."
-        ]
-      },
-      {
-        "h2": "La solución: embudo operativo en capas",
-        "paragraphs": [
-          "Capa 1 — Captura: landing por servicio o sede, formulario corto, UTMs, mensaje de confirmación. Capa 2 — Respuesta: SLA interno (por ejemplo, contactar en <30–60 minutos en horario laboral), asignación a recepción/coordinación, plantillas claras sin sonar a robot vacío.",
-          "Capa 3 — CRM: estados (nuevo, contactado, agendado, asistió, no asistió, descartado), origen, notas, consentimiento. Capa 4 — Agenda: horarios reales, reglas de duración, confirmación y recordatorio. Capa 5 — Medición: tasa de contacto, agendado, asistencia, costo por cita si hay ads.",
-          "Implementa en ese orden. Comprar un CRM caro sin SLA de respuesta solo digitaliza el desorden. Automatiza recordatorios cuando el proceso manual ya es estable; no al revés.",
-          "Stack típico de fase 1: 1–3 landings, CRM ligero a medida o integrado, tablero semanal, notificaciones al equipo. Luego: listas de espera, reasignación automática si no hay respuesta, y conexión más fina con ads.",
-          "Contenido de la landing: evita párrafos decorativos. Prioriza evidencia práctica (tiempos de atención, especialidades, ubicación, cómo llegar, qué documentos llevar si aplica) y una sola acción principal. Si ofreces WhatsApp y formulario, define cuál es el primario para no diluir conversión. Mide ambos. Cumple con expectativas: si prometes “te llamamos en 15 minutos”, tu operación debe poder cumplirlo o cambia el mensaje.",
-          "Pruebas A/B simples: un titular claro vs otro, un CTA de “Agendar” vs “Solicitar información”, formulario de 4 campos vs 7. No hace falta ciencia de cohetes; hace falta disciplina de una variable a la vez y una semana de datos. Combina eso con entrenamiento de recepción: guion breve, objeciones comunes (precio, horarios, ubicación) y registro obligatorio del resultado de la llamada. El software solo multiplica el proceso que ya existe —bueno o malo—."
-        ]
-      },
-      {
-        "h2": "Caso ilustrativo: clínica multi-tratamiento",
-        "paragraphs": [
-          "Una clínica con tres tratamientos estrella invertía en anuncios y medía “mensajes recibidos”. Al mapear el embudo, el 40% de leads no recibía respuesta el mismo día. Se implementó landing por tratamiento, CRM con estados y recordatorio de confirmación de cita.",
-          "Resultado realista esperado en 4–8 semanas: sube la tasa de agendado sobre leads contactados, baja el no-show marginalmente al inicio y, sobre todo, dirección ve números semanales accionables. Con eso decide si subir ads o reforzar personal en horas pico.",
-          "El gasto publicitario no necesariamente bajó; se volvió interpretable. Esa es captación digital adulta.",
-          "Variante frecuente: la clínica depende de recomendaciones y cree que “lo digital no aplica”. Aun así, pacientes buscan horarios, ubicación y forma de contacto en Google. Una ficha y landing claras, más respuesta rápida, capturan demanda que ya existía sin aumentar ads. La captación digital no siempre es adquirir tráfico nuevo; a menudo es no desperdiciar la intención que ya llega. Medir esa recuperación suele sorprender a dirección."
-        ]
-      },
-      {
-        "h2": "Checklist práctico para esta semana",
-        "paragraphs": [
-          "1) Define dueño del lead. 2) Mide tiempo de primera respuesta 5 días. 3) Unifica agenda con estados mínimos. 4) Reescribe la landing del servicio que más margen deja. 5) Arma un tablero manual si aún no hay sistema; luego automatízalo. 6) Recorta formularios a lo esencial.",
-          "Si al hacer esto descubres que el dolor es de software (herramientas desconectadas, permisos, multi-sede), un diagnóstico de 1–2 semanas te ahorra comprar otra licencia genérica por pánico.",
-          "Ética y cumplimiento: pide solo datos necesarios, informa para qué se usan y controla accesos. En salud, la confianza es parte de la conversión. Un formulario agresivo con 20 campos no solo convierte peor: también aumenta riesgo. Menos datos, mejor cuidado, mejor seguimiento: esa tríada sostiene captación digital serio en clínicas mexicanas."
-        ]
-      }
-    ],
-    "faq": [
-      {
-        "q": "¿Qué es captación digital para clínicas?",
-        "a": "Es el sistema que lleva a un paciente desde el canal digital hasta una cita confirmada y medible: landing, seguimiento, CRM, agenda y métricas."
-      },
-      {
-        "q": "¿Necesito CRM sí o sí?",
-        "a": "Necesitas un registro con estados y responsable. Puede ser CRM formal o un módulo a medida; lo importante es no depender de chats sueltos."
-      },
-      {
-        "q": "¿WhatsApp basta como captación?",
-        "a": "Como canal, sí; como sistema, no. Sin registro y métricas, no puedes mejorar ni capacitar al equipo."
-      },
-      {
-        "q": "¿Cuánto cuesta implementar esto?",
-        "a": "En Arissa, fases desde USD 2,000 según landings, CRM/agenda e integraciones. El costo de no implementarlo es leads y horarios perdidos."
-      },
-      {
-        "q": "¿Qué métrica mirar primero?",
-        "a": "Tiempo de primera respuesta y tasa de asistencia sobre citas agendadas. Después, costo por cita si inviertes en ads."
-      }
-    ],
-    "ctaText": "Si tu clínica pierde pacientes entre el clic y la cita, pidamos un diagnóstico del embudo o una fase 1 de captación digital con métricas claras."
   }
 ]
 

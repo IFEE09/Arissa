@@ -3,9 +3,9 @@ import { RouterLink } from 'vue-router'
 
 const footerLinks = {
   soluciones: [
-    { name: 'Captación Digital para Clínicas', path: '/captacion-digital-clinicas' },
+    { name: 'Automatizaciones', path: '/automatizaciones' },
+    { name: 'Integraciones', path: '/integraciones' },
     { name: 'Sistemas a Medida', path: '/sistemas-a-medida' },
-    { name: 'Integración de Procesos', path: '/integracion-procesos' },
   ],
   empresa: [
     { name: 'Sobre Arissa', path: '/sobre-arissa' },
@@ -48,8 +48,8 @@ const socialLinks = [
             <span class="logo-text">ARISSA</span>
           </RouterLink>
           <p class="brand-tagline">
-            Diseñamos y construimos sistemas digitales a la medida para clínicas y empresas
-            que necesitan captar mejor, operar con menos fricción y conectar sus herramientas.
+            Diseñamos automatizaciones, integraciones y sistemas digitales a la medida
+            para empresas que necesitan operar con menos fricción y conectar sus herramientas.
           </p>
           <div class="social-links">
             <a

@@ -6,9 +6,9 @@ import { useSeo } from '@/composables/useSeo'
 import { SITE_URL, OG_IMAGE } from '@/data/seoContent'
 
 useSeo(() => ({
-  title: 'Software a medida México | Arissa',
+  title: 'Automatizaciones, integraciones y sistemas a medida México | Arissa',
   description:
-    'Arissa diseña software a medida para clínicas y empresas en México: captación digital, sistemas operativos e integración de procesos. Diagnóstico acreditable.',
+    'Arissa diseña automatizaciones, integraciones y sistemas a medida para empresas en México. Menos trabajo manual, herramientas conectadas. Diagnóstico acreditable.',
   path: '/',
   image: OG_IMAGE,
   jsonLd: [
@@ -19,7 +19,7 @@ useSeo(() => ({
       url: SITE_URL,
       logo: `${SITE_URL}/favicon-arissa-logo.png`,
       description:
-        'Consultora de software a medida para clínicas y empresas en México.',
+        'Consultora de automatizaciones, integraciones y sistemas a medida para empresas en México.',
       areaServed: 'MX',
       email: 'hola@arissa.mx',
       contactPoint: {
@@ -42,9 +42,9 @@ useSeo(() => ({
 // Typewriter effect — focused on the three core offers
 const typedText = ref('')
 const words = [
-  'Captación Digital',
+  'Automatizaciones',
+  'Integraciones',
   'Sistemas a Medida',
-  'Integración de Procesos',
 ]
 let wordIndex = 0
 let charIndex = 0
@@ -79,33 +79,33 @@ const typeWriter = () => {
 const offerings = [
   {
     id: 1,
-    title: 'Captación Digital para Clínicas',
+    title: 'Automatizaciones',
     description:
-      'Landing pages de alta conversión con agenda, seguimiento de prospectos y conexión directa a tu CRM. Más solicitudes calificadas, menos citas perdidas.',
-    icon: 'fa-solid fa-stethoscope',
-    features: ['Landing optimizada por especialidad', 'Agenda y confirmaciones automáticas', 'Seguimiento de prospectos', 'Tablero de resultados'],
-    tag: 'Desde $2,000 USD',
-    path: '/captacion-digital-clinicas',
+      'Eliminamos tareas manuales repetitivas: recordatorios, generación de documentos, aprobaciones y alertas. Tu equipo deja de perder horas en trabajo mecánico.',
+    icon: 'fa-solid fa-bolt',
+    features: ['Recordatorios y notificaciones automáticas', 'Generación de documentos y reportes', 'Flujos de aprobación sin fricción', 'Alertas por eventos y umbrales'],
+    tag: 'Sprint de 2–4 semanas',
+    path: '/automatizaciones',
   },
   {
     id: 2,
-    title: 'Sistemas Operativos a Medida',
-    description:
-      'Digitalizamos el flujo crítico de tu operación: cotizaciones, pedidos, aprobaciones, inventario, reportes. Menos retrabajo, mayor trazabilidad y control total.',
-    icon: 'fa-solid fa-code',
-    features: ['Dashboard con roles y permisos', 'Reglas de negocio y aprobaciones', 'Trazabilidad de procesos', 'Reportes en tiempo real'],
-    tag: 'Proyectos por fases',
-    path: '/sistemas-a-medida',
-  },
-  {
-    id: 3,
-    title: 'Optimización e Integración',
+    title: 'Integraciones',
     description:
       'Conectamos las herramientas que ya usas —CRM, correo, hojas de cálculo, ERP— para que la información fluya sin captura manual ni errores de copiado.',
     icon: 'fa-solid fa-link',
-    features: ['Integración entre sistemas existentes', 'Eliminación de tareas manuales', 'Sincronización de datos', 'Alertas y notificaciones'],
+    features: ['Integración entre sistemas existentes', 'Eliminación de captura doble', 'Sincronización de datos', 'Monitoreo y alertas de fallas'],
     tag: 'Sprint de 4–6 semanas',
-    path: '/integracion-procesos',
+    path: '/integraciones',
+  },
+  {
+    id: 3,
+    title: 'Sistemas a la Medida',
+    description:
+      'Digitalizamos el flujo crítico de tu operación: cotizaciones, pedidos, aprobaciones, inventario, reportes. Menos retrabajo, mayor trazabilidad y control total.',
+    icon: 'fa-solid fa-code',
+    features: ['Dashboard con roles y permisos', 'Reglas de negocio propias', 'Trazabilidad de procesos', 'Reportes en tiempo real'],
+    tag: 'Proyectos por fases',
+    path: '/sistemas-a-medida',
   },
 ]
 
@@ -186,9 +186,9 @@ onUnmounted(() => {
     <section class="hero">
       <div class="container">
         <div class="hero-content animate-fadeIn">
-          <span class="hero-badge badge badge-accent">Software a Medida México</span>
+          <span class="hero-badge badge badge-accent">Automatizaciones e Integraciones México</span>
           <h1>
-            Software a medida para clínicas y empresas en México
+            Automatizaciones, integraciones y software a medida para empresas en México
             <br />
             <span class="hero-tagline">
               Diseñamos y construimos
@@ -204,8 +204,8 @@ onUnmounted(() => {
           </div>
 
           <p class="hero-subtitle">
-            Sistemas digitales a la medida para clínicas y empresas que necesitan captar mejor,
-            operar con menos fricción y conectar sus herramientas. Diseño que tu equipo adopta,
+            Automatizamos tareas manuales, conectamos las herramientas que ya usas y construimos
+            sistemas a la medida cuando el proceso lo exige. Diseño que tu equipo adopta,
             arquitectura que crece contigo.
           </p>
           <div class="hero-actions">

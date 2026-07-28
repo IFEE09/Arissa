@@ -9,9 +9,9 @@ const isMobile = ref(false)
 
 const mainLinks = [
   { name: 'Inicio', path: '/' },
+  { name: 'Automatizaciones', path: '/automatizaciones' },
+  { name: 'Integraciones', path: '/integraciones' },
   { name: 'Sistemas', path: '/sistemas-a-medida' },
-  { name: 'Clínicas', path: '/captacion-digital-clinicas' },
-  { name: 'Integración', path: '/integracion-procesos' },
   { name: 'Blog', path: '/blog' },
   { name: 'Recursos', path: '/recursos' },
   { name: 'Portafolio', path: '/portafolio' },

@@ -13,14 +13,14 @@
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ifee09.github.io/Arissa/captacion-digital-clinicas</loc>
-    <lastmod>2026-07-21</lastmod>
+    <loc>https://ifee09.github.io/Arissa/automatizaciones</loc>
+    <lastmod>2026-07-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://ifee09.github.io/Arissa/integracion-procesos</loc>
-    <lastmod>2026-07-21</lastmod>
+    <loc>https://ifee09.github.io/Arissa/integraciones</loc>
+    <lastmod>2026-07-27</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -63,12 +63,6 @@
   <url>
     <loc>https://ifee09.github.io/Arissa/blog/cuanto-cuesta-software-a-medida-mexico-2026</loc>
     <lastmod>2026-07-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://ifee09.github.io/Arissa/blog/captacion-digital-clinicas-mas-pacientes</loc>
-    <lastmod>2026-07-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
