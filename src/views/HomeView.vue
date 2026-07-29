@@ -673,7 +673,7 @@ onUnmounted(() => {
   background: linear-gradient(135deg, rgba(13, 92, 90, 0.22), rgba(26, 77, 143, 0.18));
   border: 1px solid rgba(255, 255, 255, 0.14);
   box-shadow: var(--glass-inset);
-  border-radius: var(--radius-md);
+  border-radius: var(--radius-lg); /* más redondeado */
   font-size: 1.5rem;
   color: var(--color-action);
   transition: all var(--transition-smooth);

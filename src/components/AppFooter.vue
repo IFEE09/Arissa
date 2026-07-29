@@ -194,12 +194,12 @@ const socialLinks = [
 
 .newsletter-input {
   flex: 1;
-  padding: 1rem 1.5rem;
+  padding: 1rem 1.75rem;
   font-family: 'Manrope', sans-serif;
   font-size: 0.95rem;
   background: rgba(255, 255, 255, 0.03);
   border: 1px solid var(--color-border);
-  border-radius: var(--radius-sm);
+  border-radius: var(--radius-pill); /* redondeado para hacer juego con los botones */
   color: var(--color-text-main);
   outline: none;
   transition: all var(--transition-smooth);
